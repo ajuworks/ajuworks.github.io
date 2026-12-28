@@ -481,7 +481,7 @@
    "packageName": "com.ajuworks.photorestore",
    "status": "published",
    "category": "写真",
-   "description": "古い写真の色あせ・暗さ・ザラつき・小さなゴミを端末内で補正。元の写真はそのまま。",
+   "description": "古い写真の色あせ・暗さ・ザラつきを端末内で補正。小さなゴミの除去は Pro。元の写真はそのまま。",
    "icon": "assets/apps/photo-restore/icon.png",
    "featured": false,
    "sortOrder": 207,
